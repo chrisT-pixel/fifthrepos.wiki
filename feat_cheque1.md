@@ -1,0 +1,1 @@
+When transfer money from the cheque account, the transaction charge is $2.00.
